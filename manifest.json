@@ -1,0 +1,50 @@
+{
+  "name": "Rixter145",
+  "version": "1.0.0",
+  "title": "Computer load",
+  "placement": {
+    "x": "left",
+    "y": "top"
+  },
+  "size": "content",
+  "reads": [
+    "computers.resources",
+    "tasks.board"
+  ],
+  "sql": [
+    "v_usage_v1",
+    "v_tasks_v1"
+  ],
+  "cards": {
+    "board": {
+      "view": "board",
+      "title": "Computer load",
+      "width": "full",
+      "height": "fill"
+    }
+  },
+  "header": [
+    {
+      "id": "toggle-board",
+      "icon": "open",
+      "label": "Show or hide the computer load board"
+    }
+  ],
+  "commands": [
+    {
+      "id": "toggle-board",
+      "label": "Show or hide the computer load board",
+      "presses": "toggle-board",
+      "words": [
+        "computer",
+        "load",
+        "cpu",
+        "processor",
+        "memory",
+        "queue",
+        "queued",
+        "balance"
+      ]
+    }
+  ]
+}
